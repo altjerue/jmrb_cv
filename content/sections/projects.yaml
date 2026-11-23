@@ -42,7 +42,7 @@ entries:
         model fine-tuned on Tleco-generated synthetic light curves (in
         progress).
   - heading: Tleco
-    right: Jan 2024 – Sep 2024
+    right: Jan 2024 – Nov 2024
     sub: Radiative-transfer toolkit (Rust/Python)
     sub_right: "[github.com/zkdavis/Tleco](https://github.com/zkdavis/Tleco)"
     bullets:
