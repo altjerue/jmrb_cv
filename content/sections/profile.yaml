@@ -1,8 +1,9 @@
 title: Professional Summary
 paragraph: >-
-  Computational physicist (Ph.D.) with 10+ years writing scientific code,
-  running computational experiments, and validating models against data.
-  Currently evaluates frontier language models on expert-level physics
-  reasoning and builds neural-network surrogates of expensive simulations.
-  Author of open-source scientific libraries (Paramo, Tleco; ApJ 2024)
-  with code review and unit testing, and mentor of graduate students.
+  Computational physicist (Ph.D.) with 10+ years building and testing
+  numerical models, including a Lagrangian particle-dispersion code for
+  wind-driven transport over hilly, forested terrain, and calibrating them
+  against observations with gradient-based parameter estimation. Experienced
+  with geospatial data, Gaussian process regression, and reproducible
+  scientific software (Python, R, C++). Author of open-source
+  libraries (Paramo, Tleco; ApJ 2024) and mentor of graduate students.
