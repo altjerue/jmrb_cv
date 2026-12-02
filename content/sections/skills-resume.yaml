@@ -1,22 +1,20 @@
 title: Skills
 skills:
   - label: Languages
-    text: Python, C/C++, Fortran 95, R, Rust, Octave, SQL, Java, Julia, Shell
-  - label: Simulation & Modeling
-    text: >-
-      High-fidelity physics simulation (multiscale/multiphysics, radiative
-      transfer, relativistic MHD, Lagrangian particle dispersion), numerical
-      PDEs (Fokker–Planck, advection–diffusion), finite difference/volume
-      methods, model validation, physics-informed synthetic data generation,
-      uncertainty quantification, parameter estimation
+    text: Python, C/C++, R, Rust, SQL, Fortran 95, Java, Julia, Shell
   - label: ML & Data
     text: >-
-      Scientific ML, Gaussian process regression, surrogate modeling,
-      Bayesian inference, geospatial data (QGIS, DEM terrain analysis), PyTorch, TensorFlow, scikit-learn,
-      gradient-based optimization, neural networks, random forest
-  - label: HPC & GPU
+      Scientific machine learning, language-model evaluation, surrogate
+      modeling, Bayesian inference, Gaussian process regression, PyTorch,
+      scikit-learn, TensorFlow, random forest, neural networks, SVM,
+      gradient-based optimization, ML-assisted parameter estimation, NumPy,
+      SciPy, Pandas, Astropy
+  - label: Geospatial
     text: >-
-      OpenMP, MPI, OpenACC (GPU exploration), SLURM, PBS, HDF5, parallel computing (Frontera)
+      Sentinel-1/2 multispectral processing, DEM terrain analysis,
+      raster/vector data pipelines, QGIS
+  - label: HPC & Parallel
+    text: OpenMP, OpenACC (GPU offloading), MPI, SLURM, PBS, HDF5
   - label: Tools
     text: >-
       Git, Docker, Azure, Jenkins, OpenShift, Kafka, Splunk, Jira, ParaView,

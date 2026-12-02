@@ -14,7 +14,7 @@ skills:
       generation, uncertainty quantification, parameter estimation
   - label: ML & Data
     text: >-
-      Scientific ML, surrogate modeling, Bayesian inference, Gaussian
+      Scientific ML, language-model evaluation (scientific reasoning), surrogate modeling, Bayesian inference, Gaussian
       process regression, gradient-based optimization, PyTorch,
       TensorFlow, scikit-learn, NumPy, SciPy, Pandas, Astropy, neural
       networks, SVM, random forest, JAX (introductory coursework)
