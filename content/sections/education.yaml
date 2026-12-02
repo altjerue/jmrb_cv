@@ -8,8 +8,9 @@ entries:
       - Excellent *cum laude*
       - "Advisors: Prof. Miguel A. Aloy and Dr. Petar Mimica"
       - >-
-        Thesis: [Numerical treatment of radiation processes in the
-        internal shocks of magnetized relativistic outflows](http://roderic.uv.es/handle/10550/60003)
+        Thesis: *Numerical treatment of radiation processes in the internal
+        shocks of magnetized relativistic outflows*
+      - Thesis simulations run and extended with the C-SPEV code
   - heading: M.Sc. in Physics
     right: Aug 2009 – Sep 2011
     sub: Universidad Michoacana de San Nicolás de Hidalgo
@@ -17,8 +18,8 @@ entries:
     details:
       - "Advisor: Prof. José A. Cervera"
       - >-
-        Thesis: *Study of TOV stars with the SPH method* (wrote an SPH
-        hydrodynamics code to study the stability of relativistic stars)
+        Thesis: *Study of TOV stars with the SPH method* (wrote a relativistic
+        SPH code to study the stability of polytropic stars)
   - heading: B.Sc. in Physics
     right: Aug 2004 – Dec 2008
     sub: Universidad Autónoma del Estado de México

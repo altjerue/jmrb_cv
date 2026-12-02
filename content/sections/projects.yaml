@@ -34,16 +34,13 @@ entries:
         Fitting Gaussian process regression to a lower bound on the jet
         Lorentz factor for a 334-source MOJAVE cross-matched subsample.
       - >-
-        Building a neural-network surrogate of the forward model (jet
-        parameters to observable SEDs), to be benchmarked against Tleco
-        simulations, to enable fast parameter inference.
-      - >-
-        Forecasting blazar gamma-ray flares with a time-series foundation
-        model fine-tuned on Tleco-generated synthetic light curves (in
-        progress).
+        Planned next stages: a neural-network emulator of the Tleco forward
+        model (jet parameters to observable SEDs) for fast parameter
+        inference, and flare forecasting with a time-series foundation
+        model fine-tuned on Tleco-generated synthetic light curves.
   - heading: Tleco
-    right: Jan 2024 – Sep 2024
-    sub: Radiative-transfer toolkit (Rust/Python)
+    right: Jan 2024 – Nov 2024
+    sub: Radiative transfer toolkit (Rust/Python)
     sub_right: "[github.com/zkdavis/Tleco](https://github.com/zkdavis/Tleco)"
     bullets:
       - >-
@@ -52,11 +49,11 @@ entries:
         Paramo [@Davis:2024ru].
   - heading: Paramo
     right: Oct 2018 – Apr 2022
-    sub: Radiative-transfer library (Fortran 95, OpenMP)
+    sub: Radiative transfer library (Fortran 95, OpenMP)
     sub_right: "[github.com/altjerue/paramo](https://github.com/altjerue/paramo)"
     bullets:
       - >-
-        Fokker–Planck and radiative-transfer solver for relativistic
+        Fokker–Planck and radiative transfer equations solver for relativistic
         particle distributions, parallelized with OpenMP; used by other
         groups, including Combi & Siegel (2023).
   - heading: PatchworkMHD

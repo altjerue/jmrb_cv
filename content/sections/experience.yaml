@@ -58,7 +58,7 @@ entries:
         the Fokker–Planck equation coupled to radiative transfer to model
         radiation from relativistic outflows (ApJ 2024) [@Davis:2024ru].
       - >-
-        Developing WindsOfChange with the UW Forest Mycobiome Lab: a C++/R
+        Started WindsOfChange (ongoing open-source project) with the UW Forest Mycobiome Lab: a C++/R
         library that simulates wind-driven spore dispersal over forested,
         hilly terrain, parallelized with RcppParallel and OpenMP.
       - >-
@@ -126,7 +126,7 @@ entries:
     sub: Purdue University
     sub_right: West Lafayette, IN
     intro: >-
-      Radiative-transfer modeling of relativistic jets (blazars and
+      Radiative transfer modeling of relativistic jets (blazars and
       gamma-ray burst afterglows).
     bullets:
       - >-
@@ -167,7 +167,7 @@ entries:
         (grayscale conversion, intensity normalization, spatial feature
         extraction).
       - >-
-        Released an open-source Python tool for radiative-transfer spectra
+        Released an open-source Python tool for radiative transfer spectra
         and light curves.
       - >-
         Organized an HDF5 workshop to train graduate students in
@@ -180,13 +180,13 @@ entries:
     sub_right: Valencia, Spain
     bullets:
       - >-
-        Automated runs of the C-SPEV radiative-transfer code with Shell
-        and Python pipelines: 10–60 simulations per project and tens of GB
-        of HDF5 output, with data-quality checks for downstream analysis.
-      - >-
         Studied how magnetization of shocked plasma shapes the radiation
-        spectra of relativistic internal shocks, using the C-SPEV simulation
-        code.
+        spectra of relativistic internal shocks, using C-SPEV (MHD + kinetic +
+        radiative transfer) simulation code.
+      - >-
+        Automated runs of the C-SPEV code with Shell and Python pipelines: 10–60
+        simulations per project and tens of GB of HDF5 output, with data-quality
+        checks for downstream analysis.
       - >-
         Analyzed multi-wavelength observations from the NASA Fermi-LAT
         telescope and the Very Long Baseline Array (VLBA), including

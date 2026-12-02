@@ -5,7 +5,7 @@ skills:
   - label: ML & Data
     text: >-
       Scientific machine learning, language-model evaluation, surrogate
-      modeling, Bayesian inference, Gaussian process regression, PyTorch,
+      modeling (in development), Gaussian process regression, PyTorch,
       scikit-learn, TensorFlow, random forest, neural networks, SVM,
       gradient-based optimization, ML-assisted parameter estimation, NumPy,
       SciPy, Pandas, Astropy

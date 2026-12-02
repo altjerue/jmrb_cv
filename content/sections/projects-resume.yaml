@@ -10,10 +10,7 @@ entries:
         Fermi-LAT 4LAC-DR3 catalog (3,407 sources) to recover physical jet
         parameters from multi-wavelength data.
       - >-
-        Building a neural-network emulator of the physics-based Tleco model
-        that maps physical jet parameters to observable spectral energy
-        distributions, to be validated against Tleco output (in progress).
-      - >-
-        Forecasting blazar gamma-ray flares with a time-series foundation
-        model fine-tuned on Tleco-generated synthetic light curves (in
-        progress).
+        Planned next stages: a neural-network emulator of the Tleco forward
+        model (jet parameters to observable SEDs) for fast parameter
+        inference, and flare forecasting with a time-series foundation
+        model fine-tuned on Tleco-generated synthetic light curves.
