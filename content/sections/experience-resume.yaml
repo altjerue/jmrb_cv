@@ -34,7 +34,7 @@ entries:
         watershed with the Wetland Intrinsic Potential (WIP) random-forest
         model, reaching >75% accuracy.
 
-  # MARK: Indi
+  # MARK: Indep
   - heading: Independent Researcher & Open-Source Developer
     right: Jan 2024 – May 2025
     sub: Self-directed
@@ -48,9 +48,10 @@ entries:
         Fokker–Planck equation coupled to radiative transfer to model
         radiation from relativistic outflows (ApJ 2024).
       - >-
-        Developing WindsOfChange with the UW Forest Mycobiome Lab: a C++/R
-        library that simulates wind-driven spore dispersal over forested,
-        hilly terrain, parallelized with RcppParallel and OpenMP.
+        Started WindsOfChange (ongoing open-source project) with the UW Forest
+        Mycobiome Lab: a C++/R library that simulates wind-driven spore
+        dispersal over forested, hilly terrain, parallelized with RcppParallel
+        and OpenMP.
 
   # MARK: Paychex
   - heading: Software Engineer
@@ -95,7 +96,7 @@ entries:
     sub: Purdue University
     # sub_right: West Lafayette, IN
     intro: >-
-      Radiative-transfer modeling of relativistic jets (blazars and
+      Radiative transfer modeling of relativistic jets (blazars and
       gamma-ray burst afterglows).
     bullets:
       - >-
@@ -139,5 +140,5 @@ entries:
     bullets:
       - >-
         Studied how magnetization of shocked plasma shapes the radiation
-        spectra of relativistic internal shocks, using the C-SPEV
-        simulation code.
+        spectra of relativistic internal shocks, using the C-SPEV (MHD +
+        kinetic + radiative transfer) simulation code.

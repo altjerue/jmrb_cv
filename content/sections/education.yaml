@@ -10,6 +10,7 @@ entries:
       - >-
         Thesis: *Numerical treatment of radiation processes in the internal
         shocks of magnetized relativistic outflows*
+      - Thesis simulations run and extended with the C-SPEV code
   - heading: M.Sc. in Physics
     right: Aug 2009 – Sep 2011
     sub: Universidad Michoacana de San Nicolás de Hidalgo
